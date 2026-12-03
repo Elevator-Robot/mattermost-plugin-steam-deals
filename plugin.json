@@ -1,0 +1,13 @@
+{
+  "id": "com.elevatorrobot.steam-deals",
+  "name": "Steam Deals",
+  "description": "Browse and filter US Steam discounts inside Mattermost.",
+  "version": "0.1.1",
+  "homepage_url": "https://github.com/Elevator-Robot/mattermost-plugin-steam-deals",
+  "support_url": "https://github.com/Elevator-Robot/mattermost-plugin-steam-deals/issues",
+  "release_notes_url": "https://github.com/Elevator-Robot/mattermost-plugin-steam-deals/releases",
+  "icon_path": "assets/icon.svg",
+  "min_server_version": "11.7.0",
+  "server": {"executables": {"linux-amd64": "server/plugin-linux-amd64", "linux-arm64": "server/plugin-linux-arm64"}},
+  "webapp": {"bundle_path": "webapp/main.js"}
+}

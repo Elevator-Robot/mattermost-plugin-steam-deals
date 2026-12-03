@@ -1,0 +1,15 @@
+{
+  "name": "mattermost-plugin-steam-deals",
+  "private": true,
+  "version": "0.1.1",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "npm run build && playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.64.0",
+    "esbuild": "0.25.12",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  }
+}
